@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: chow-sang-sang-dashboard
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /login.html
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ACCESS_PASSWORD
+        value: css2026
+      - key: SESSION_SECRET
+        generateValue: true

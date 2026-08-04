@@ -1,0 +1,866 @@
+{
+  "updates": [
+    {
+      "date": "07-30",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "玻璃材质调整"
+    },
+    {
+      "date": "07-30",
+      "project": "广州天河",
+      "type": "平面图",
+      "note": "增加道具"
+    },
+    {
+      "date": "07-30",
+      "project": "澳门巴黎人",
+      "type": "平面图",
+      "note": "尺寸微调"
+    },
+    {
+      "date": "07-30",
+      "project": "武汉世贸",
+      "type": "平面图",
+      "note": "平面图全图设计发送中（9/11）"
+    },
+    {
+      "date": "07-30",
+      "project": "深圳罗湖",
+      "type": "平面图",
+      "note": "平面图全图设计发送中（8/25）"
+    },
+    {
+      "date": "07-29",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "门楣调整"
+    },
+    {
+      "date": "07-29",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "增加道具"
+    },
+    {
+      "date": "07-29",
+      "project": "香港太行",
+      "type": "效果图",
+      "note": "平面微调，增加道具"
+    },
+    {
+      "date": "07-29",
+      "project": "广州天河",
+      "type": "平面图",
+      "note": "增加道具"
+    },
+    {
+      "date": "07-29",
+      "project": "澳门巴黎人",
+      "type": "平面图",
+      "note": "布局调整"
+    },
+    {
+      "date": "07-28",
+      "project": "太原天美",
+      "type": "施工图",
+      "note": "综合效果图修改重新修改施工图"
+    },
+    {
+      "date": "07-28",
+      "project": "成都IFS",
+      "type": "效果图",
+      "note": "吊灯调整，壁柜优化"
+    },
+    {
+      "date": "07-28",
+      "project": "成都IFS",
+      "type": "效果图",
+      "note": "墙面曲线调整，壁柜优化，灯光调整"
+    },
+    {
+      "date": "07-28",
+      "project": "台湾大江百货",
+      "type": "平面图",
+      "note": "平面图提交"
+    },
+    {
+      "date": "07-27",
+      "project": "香港太行",
+      "type": "效果图",
+      "note": "墙面增加部分材质，平面布局调整"
+    },
+    {
+      "date": "07-27",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "货柜布局调整"
+    },
+    {
+      "date": "07-27",
+      "project": "成都IFS",
+      "type": "效果图",
+      "note": "材质灯光调整，吊灯调整，增加option"
+    },
+    {
+      "date": "07-27",
+      "project": "广州天河",
+      "type": "施工图",
+      "note": "同步效果图调整"
+    },
+    {
+      "date": "07-27",
+      "project": "台湾高雄LALA",
+      "type": "效果图",
+      "note": "效果图提交，调整后重新制作施工图"
+    },
+    {
+      "date": "07-27",
+      "project": "台湾大江百货",
+      "type": "平面图",
+      "note": "平面图开始制作"
+    },
+    {
+      "date": "07-26",
+      "project": "广州天河",
+      "type": "平面图",
+      "note": "货柜调整"
+    },
+    {
+      "date": "07-25",
+      "project": "广州天河",
+      "type": "平面图",
+      "note": "布局重新调整三轮"
+    },
+    {
+      "date": "07-24",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "墙面位置改动"
+    },
+    {
+      "date": "07-24",
+      "project": "成都IFS",
+      "type": "效果图",
+      "note": "墙面曲线调整，壁柜优化，材质调整"
+    },
+    {
+      "date": "07-24",
+      "project": "广州天河",
+      "type": "效果图",
+      "note": "根据现场条件重新调整效果图，增加门楣"
+    },
+    {
+      "date": "07-23",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "VIP材质调整，壁柜尺寸调整"
+    },
+    {
+      "date": "07-23",
+      "project": "台湾高雄LALA",
+      "type": "效果图",
+      "note": "效果图开始制作"
+    },
+    {
+      "date": "07-21",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "橱窗效果修改"
+    },
+    {
+      "date": "07-21",
+      "project": "广州天河",
+      "type": "施工图",
+      "note": "平面调整，施工图同步调整"
+    },
+    {
+      "date": "07-20",
+      "project": "成都IFS",
+      "type": "平面图",
+      "note": "布局微调三轮"
+    },
+    {
+      "date": "07-17",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "立面增加木雕元素，层高降低，LOGO调整"
+    },
+    {
+      "date": "07-17",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "vip屏风修改，增加橱窗效果"
+    },
+    {
+      "date": "07-17",
+      "project": "香港太行",
+      "type": "效果图",
+      "note": "墙面重新梳理设计，层高调至3000"
+    },
+    {
+      "date": "07-17",
+      "project": "成都IFS",
+      "type": "平面图",
+      "note": "布局调整五轮"
+    },
+    {
+      "date": "07-17",
+      "project": "成都IFS",
+      "type": "效果图",
+      "note": "墙面重新梳理设计，层高调至3000"
+    },
+    {
+      "date": "07-16",
+      "project": "澳门巴黎人",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "07-16",
+      "project": "成都IFS",
+      "type": "平面图",
+      "note": "布局重新调整，增加option"
+    },
+    {
+      "date": "07-16",
+      "project": "澳门巴黎人",
+      "type": "平面图",
+      "note": "根据商场图纸重新布局"
+    },
+    {
+      "date": "07-15",
+      "project": "成都IFS",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "07-15",
+      "project": "广州天河",
+      "type": "效果图",
+      "note": "门楣调整，道具调整"
+    },
+    {
+      "date": "07-13",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "门楣根据现场情况调整"
+    },
+    {
+      "date": "07-10",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "门楣调整"
+    },
+    {
+      "date": "07-10",
+      "project": "成都IFS",
+      "type": "平面图",
+      "note": "商场要求重新调整布局"
+    },
+    {
+      "date": "07-10",
+      "project": "广州天河",
+      "type": "效果图",
+      "note": "调整门楣，增加道具"
+    },
+    {
+      "date": "07-08",
+      "project": "澳门京行",
+      "type": "施工图",
+      "note": "灯具套图"
+    },
+    {
+      "date": "07-08",
+      "project": "广州天河",
+      "type": "效果图",
+      "note": "增加屏风调整灯光"
+    },
+    {
+      "date": "07-07",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "墙面材质调整，增加option，增加货柜，调整vip"
+    },
+    {
+      "date": "07-06",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "门楣灯光调整"
+    },
+    {
+      "date": "07-06",
+      "project": "广州天河",
+      "type": "效果图",
+      "note": "墙面材质灯光调整"
+    },
+    {
+      "date": "07-03",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "墙面细节调整"
+    },
+    {
+      "date": "07-03",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "VIP室微调"
+    },
+    {
+      "date": "07-02",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "调整材质"
+    },
+    {
+      "date": "07-02",
+      "project": "太原天美",
+      "type": "效果图",
+      "note": "材质，灯光，九宫格柜，天花结构调整"
+    },
+    {
+      "date": "07-02",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "椅子换新"
+    },
+    {
+      "date": "07-02",
+      "project": "广州天河",
+      "type": "平面图",
+      "note": "道具角度调整"
+    },
+    {
+      "date": "07-01",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "货柜微调"
+    },
+    {
+      "date": "06-30",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "增加option"
+    },
+    {
+      "date": "06-30",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "仓库调整"
+    },
+    {
+      "date": "06-30",
+      "project": "成都IFS",
+      "type": "平面图",
+      "note": "增加设备"
+    },
+    {
+      "date": "06-29",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "布局微调"
+    },
+    {
+      "date": "06-29",
+      "project": "成都IFS",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "06-25",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "06-24",
+      "project": "广州天河",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "06-24",
+      "project": "澳门巴黎人",
+      "type": "平面图",
+      "note": "布局微调"
+    },
+    {
+      "date": "06-22",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "增加option"
+    },
+    {
+      "date": "06-22",
+      "project": "广州天河",
+      "type": "平面图",
+      "note": "布局调整"
+    },
+    {
+      "date": "06-18",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "道具调整，logo水牌调整"
+    },
+    {
+      "date": "06-17",
+      "project": "太原天美",
+      "type": "平面图",
+      "note": "尺寸微调"
+    },
+    {
+      "date": "06-17",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "06-16",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "货柜壁柜重新调整"
+    },
+    {
+      "date": "06-16",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "06-15",
+      "project": "香港太行",
+      "type": "平面图",
+      "note": "取消树元素"
+    },
+    {
+      "date": "06-12",
+      "project": "澳门京行",
+      "type": "效果图",
+      "note": "墙面重新梳理设计，增加一个option"
+    },
+    {
+      "date": "06-11",
+      "project": "太原天美",
+      "type": "平面图",
+      "note": "臻品雅廊、橱窗调整"
+    },
+    {
+      "date": "06-05",
+      "project": "太原天美",
+      "type": "平面图",
+      "note": "货柜调整"
+    },
+    {
+      "date": "06-04",
+      "project": "太原天美",
+      "type": "平面图",
+      "note": "仓库布局调整"
+    },
+    {
+      "date": "06-03",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "布局重新调整两轮"
+    },
+    {
+      "date": "06-03",
+      "project": "太原天美",
+      "type": "平面图",
+      "note": "布局重新调整两轮"
+    },
+    {
+      "date": "06-02",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "05-28",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "布局重新调整"
+    },
+    {
+      "date": "05-27",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "布局重新调整两轮"
+    },
+    {
+      "date": "05-25",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "布局微整"
+    },
+    {
+      "date": "05-20",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "货柜调整"
+    },
+    {
+      "date": "05-19",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "根据最新复尺图纸重新调整"
+    },
+    {
+      "date": "05-15",
+      "project": "澳门京行",
+      "type": "平面图",
+      "note": "布局重新调整，货柜调整两轮"
+    }
+  ],
+  "projects": [
+    {
+      "name": "澳门京行",
+      "location": "澳门",
+      "area": "88㎡",
+      "style": "店铺（金光咖）",
+      "status": "效果图待确认",
+      "statusType": "rendering",
+      "progress": 67,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "05-12",
+          "submit": "05-14",
+          "confirm": "06-05",
+          "duration": "24天"
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "06-05",
+          "submit": "06-11",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "07-02",
+          "submit": "07-07",
+          "confirm": "",
+          "duration": ""
+        }
+      ]
+    },
+    {
+      "name": "太原天美",
+      "location": "太原",
+      "area": "117㎡",
+      "style": "店铺（apm雅致版）",
+      "status": "施工阶段",
+      "statusType": "construction",
+      "progress": 100,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "05-23",
+          "submit": "05-25",
+          "confirm": "07-07",
+          "duration": "45天"
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "06-19",
+          "submit": "06-26",
+          "confirm": "07-24",
+          "duration": "35天"
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "07-06",
+          "submit": "07-14",
+          "confirm": "07-29",
+          "duration": "23天"
+        }
+      ]
+    },
+    {
+      "name": "香港太行",
+      "location": "香港",
+      "area": "198㎡",
+      "style": "店铺（apm雅致版50%创新）",
+      "status": "效果图待确认",
+      "statusType": "rendering",
+      "progress": 50,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "06-10",
+          "submit": "06-12",
+          "confirm": "07-07",
+          "duration": "27天"
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "07-09",
+          "submit": "07-15",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        }
+      ]
+    },
+    {
+      "name": "成都IFS",
+      "location": "成都",
+      "area": "189㎡",
+      "style": "店铺（设计师版）",
+      "status": "效果图进行中",
+      "statusType": "rendering",
+      "progress": 50,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "06-20",
+          "submit": "06-22",
+          "confirm": "07-20",
+          "duration": "30天"
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "07-19",
+          "submit": "07-22",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        }
+      ]
+    },
+    {
+      "name": "广州天河",
+      "location": "广州",
+      "area": "180㎡",
+      "style": "店铺（金光咖）",
+      "status": "施工阶段",
+      "statusType": "construction",
+      "progress": 100,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "06-17",
+          "submit": "06-18",
+          "confirm": "07-02",
+          "duration": "15天"
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "07-01",
+          "submit": "07-03",
+          "confirm": "07-24",
+          "duration": "23天"
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "07-11",
+          "submit": "07-16",
+          "confirm": "07-24",
+          "duration": "13天"
+        }
+      ]
+    },
+    {
+      "name": "澳门巴黎人",
+      "location": "澳门",
+      "area": "88㎡",
+      "style": "店铺（apm雅致版）",
+      "status": "平面图待确认",
+      "statusType": "plan",
+      "progress": 17,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "06-20",
+          "submit": "06-22",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        }
+      ]
+    },
+    {
+      "name": "台湾高雄LALA",
+      "location": "台湾",
+      "area": "265㎡",
+      "style": "店铺（鱼影随盈）",
+      "status": "效果图调整中",
+      "statusType": "rendering",
+      "progress": 50,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "",
+          "submit": "",
+          "confirm": "已确认",
+          "duration": ""
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "07-23",
+          "submit": "07-27",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        }
+      ]
+    },
+    {
+      "name": "台湾大江百货",
+      "location": "台湾",
+      "area": "180㎡",
+      "style": "店铺（鱼影随盈）",
+      "status": "平面图制作中",
+      "statusType": "plan",
+      "progress": 17,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "07-27",
+          "submit": "07-28",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        }
+      ]
+    },
+    {
+      "name": "武汉世贸",
+      "location": "武汉",
+      "area": "177㎡",
+      "style": "店铺（apm雅致版）",
+      "status": "设计中",
+      "statusType": "design",
+      "progress": 17,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        }
+      ]
+    },
+    {
+      "name": "深圳罗湖",
+      "location": "深圳",
+      "area": "122㎡",
+      "style": "店铺（设计师版）",
+      "status": "设计中",
+      "statusType": "design",
+      "progress": 17,
+      "phases": [
+        {
+          "icon": "📐",
+          "name": "平面图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": ""
+        },
+        {
+          "icon": "🎨",
+          "name": "效果图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        },
+        {
+          "icon": "🔨",
+          "name": "施工图",
+          "start": "",
+          "submit": "",
+          "confirm": "",
+          "duration": "未开始"
+        }
+      ]
+    }
+  ]
+}
